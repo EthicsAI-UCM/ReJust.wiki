@@ -1,10 +1,16 @@
-## Objetivos del Sprint
-* Objetivo principal 1.
-* Objetivo secundario 2.
+## Objetivos del Sprint 1
 
-## Tareas (Product Backlog)
-* [ ] Tarea 1 (@usuario asignado)
-* [ ] Tarea 2 (@usuario asignado)
+Durante nuestra primera sesión de planificación, nos centramos en asentar las bases del proyecto ReJust mediante las siguientes actividades iniciales:
+*   **Lluvia de ideas (Brainstorming):** Definición del concepto general, alcance y límites del sistema (separación funcional entre el análisis de sentencias y la monitorización penitenciaria).
+*   **Establecimiento de roles:** Asignación de responsabilidades y metodologías de trabajo dentro del equipo para estructurar el desarrollo del proyecto.
 
-## Riesgos o Bloqueos anticipados
-* Posible problema X.
+## Tareas (Sprint Backlog)
+
+Para lograr la especificación inicial del sistema, establecimos los siguientes objetivos técnicos y de investigación:
+
+*   [ ] **Ámbito y Alcance (Rodrigo):** Delimitar la aplicación del sistema al ámbito penal y penitenciario en España para 2030, especificando expresamente las áreas excluidas (como la jurisdicción de menores o la fase de instrucción).
+*   [ ] **Uso de IA y Componentes (Lucas):** Definir el funcionamiento automatizado del sistema detallando la arquitectura técnica, como el uso de RAG multi-hop, sistemas multiagente y Vision-Language Models (VLMs).
+*   [ ] **Definición de Actores (Pablo):** Identificar todos los perfiles implicados en el ecosistema (jueces, internos, reguladores, proveedores) y justificar la elección de la perspectiva de la persona interna.
+*   [ ] **Datos y Modelos (Alberto):** Especificar la arquitectura tecnológica (RAG multi-hop, grafos de conocimiento, Vision-Language Models) y detallar la ingesta de datos personales, respetando los principios de minimización.
+*   [ ] **Análisis de Riesgos Éticos (Andrea):** Identificar y proponer mecanismos de mitigación para problemas críticos como la privacidad, los sesgos algorítmicos, la hipervigilancia y la falta de explicabilidad (caja negra).
+*   [ ] **Investigación de Referencias (Jesús):** Recopilar y analizar antecedentes de proyectos similares (COMPAS, RisCanvi, PROMETEA, Graph-R1) para fundamentar la originalidad y la viabilidad técnica de ReJust para el año 2030.
