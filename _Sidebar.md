@@ -7,3 +7,6 @@
 * [[Sprint 2 Planning ]]
 * [[Sprint 2 Review ]]
 * [[Sprint 2 Retrospective ]]
+
+**Sprint 3**
+* [[Sprint 3 Planning ]]
