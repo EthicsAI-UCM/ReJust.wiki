@@ -8,11 +8,11 @@ Blindar la especificación técnica de ReJust frente a las debilidades detectada
 ### Sprint Backlog y Asignación de Tareas
 
 *    **@Alberto10Al:** Mejoras del proyecto en base al debate (Identidad, utilidad neutral, exclusión de jurados y justificación del dataset de vídeo y borrado a 30 días).
-*   [ ] **@Lucas:** Diseño de Mock-ups (Arquitectura general y GUI de baja fidelidad para Sentencia y Seguimiento).
-*   [ ] **@Andrea:** Profundizar Riesgos (Análisis a macro-escala, impacto de un error del 1% en millones de personas y colectivos afectados).
-*   [ ] **@Pablo Medina:** Reflexión posturas "macro" (Debate interno sobre aceleracionismo/safetyismo/escepticismo y postura oficial de ReJust).
-*   [ ] **@Jesus:** Personalización (Definir los límites de adaptación de la IA a las preferencias del usuario y prevención de sesgos/ideologías de odio).
-*   [ ] **@Rodri:** Robustez (Diseño y documentación de los 10 prompts/casos límite intentando romper el sistema mediante ambigüedad, sesgos o jailbreaks).
+*    **@LucasLeonSig :** Diseño de Mock-ups (Arquitectura general y GUI de baja fidelidad para Sentencia y Seguimiento).
+*    **@Andrea:** Profundizar Riesgos (Análisis a macro-escala, impacto de un error del 1% en millones de personas y colectivos afectados).
+*    **@Pablo Medina:** Reflexión posturas "macro" (Debate interno sobre aceleracionismo/safetyismo/escepticismo y postura oficial de ReJust).
+*    **@Jesus:** Personalización (Definir los límites de adaptación de la IA a las preferencias del usuario y prevención de sesgos/ideologías de odio).
+*    **@Rodri:** Robustez (Diseño y documentación de los 10 prompts/casos límite intentando romper el sistema mediante ambigüedad, sesgos o jailbreaks).
 
 ---
 
