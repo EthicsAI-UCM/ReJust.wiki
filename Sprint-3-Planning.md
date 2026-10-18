@@ -11,7 +11,7 @@ El objetivo fundamental de este tercer sprint es blindar de forma definitiva el 
      - Redactar la justificación de "Plausibilidad": identificar qué partes de ReJust son frágiles o dudosas y argumentar, con referencias bibliográficas, por qué la tecnología propuesta será viable para el año 2030.   
 *    **[]:** **Gestión de Riesgos y Control Absoluto (El "Auditor de Riesgos")**
      - Diseñar una tabla detallada con un mínimo de 8 riesgos de distinta tipología.   
-     - Cada riesgo debe incluir: nombre, descripción, escala de gravedad, escala de probabilidad, acciones de prevención y acciones de contingencia.
+         - Cada riesgo debe incluir: nombre, descripción, escala de gravedad, escala de probabilidad, acciones de prevención y acciones de contingencia.
      - Definir de 3 a 5 "Líneas rojas" o prohibiciones estrictas del sistema. 
 *    **[]:** **Límites, Emergencias y Rendición de Cuentas.** 
      - Establecer los protocolos de paradas de emergencia: quién tiene autoridad para detener el sistema, bajo qué condiciones medibles y mediante qué procedimiento.   
