@@ -7,12 +7,12 @@ Blindar la especificación técnica de ReJust frente a las debilidades detectada
 
 ### Sprint Backlog y Asignación de Tareas
 
-*    **[@Alberto10Al](https://github.com/Alberto10Al):** Mejoras del proyecto en base al debate (Identidad, utilidad neutral, exclusión de jurados y justificación del dataset de vídeo y borrado a 30 días).
-*    **[@LucasLeonSig](https://github.com/LucasLeonSig):** Diseño de Mock-ups (Arquitectura general y GUI de baja fidelidad para Sentencia y Seguimiento).
-*    **[@Andreeanr](https://github.com/Andreeanr):** Profundizar Riesgos (Análisis a macro-escala, impacto de un error del 1% en millones de personas y colectivos afectados).
-*    **@Pablaaa(https://github.com/Pablaaa):** Reflexión posturas "macro" (Debate interno sobre aceleracionismo/safetyismo/escepticismo y postura oficial de ReJust).
-*    **[@jesrod06](https://github.com/jesrod06):** Personalización (Definir los límites de adaptación de la IA a las preferencias del usuario y prevención de sesgos/ideologías de odio).
-*    **[@Rodri](https://github.com/rodriiiiiiiiiiiii):** Robustez (Diseño y documentación de los 10 prompts/casos límite intentando romper el sistema mediante ambigüedad, sesgos o jailbreaks).
+*    **[@Alberto](https://github.com/Alberto10Al):** Mejoras del proyecto en base al debate (Identidad, utilidad neutral, exclusión de jurados y justificación del dataset de vídeo y borrado a 30 días).
+*    **[@Lucas](https://github.com/LucasLeonSig):** Diseño de Mock-ups (Arquitectura general y GUI de baja fidelidad para Sentencia y Seguimiento).
+*    **[@Andrea](https://github.com/Andreeanr):** Profundizar Riesgos (Análisis a macro-escala, impacto de un error del 1% en millones de personas y colectivos afectados).
+*    **[@Pablo](https://github.com/Pablaaa):** Reflexión posturas "macro" (Debate interno sobre aceleracionismo/safetyismo/escepticismo y postura oficial de ReJust).
+*    **[@Jesús](https://github.com/jesrod06):** Personalización (Definir los límites de adaptación de la IA a las preferencias del usuario y prevención de sesgos/ideologías de odio).
+*    **[@Rodrigo](https://github.com/rodriiiiiiiiiiiii):** Robustez (Diseño y documentación de los 10 prompts/casos límite intentando romper el sistema mediante ambigüedad, sesgos o jailbreaks).
 
 ---
 
