@@ -19,7 +19,7 @@ El objetivo fundamental de este tercer sprint es blindar de forma definitiva el 
 *    **[]:** **Usuarios y Colectivos Vulnerables.**
      - Mapear quién usa el sistema, quién se ve afectado y las relaciones de poder subyacentes.   
      - Analizar un mínimo de 3 colectivos en situación de vulnerabilidad o desigualdad (por renta, etnia, género, etc.).   
-     - Desarrollar el impacto de la interseccionalidad (casos donde un individuo pertenece a dos o más de estos colectivos vulnerables).   
+          - Desarrollar el impacto de la interseccionalidad (casos donde un individuo pertenece a dos o más de estos colectivos vulnerables).   
 *    **[]:** **Auditoría de Sesgos.**
      - Investigar los sesgos potenciales (estigmatización, infrarrepresentación) y sus consecuencias prácticas mediante ejemplos.   
      - Identificar las fuentes de sesgo (datos históricos, arquitectura del modelo, diseño del producto o composición del equipo de desarrollo) y documentar las estrategias de prevención y reparación.   
