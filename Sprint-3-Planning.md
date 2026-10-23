@@ -30,7 +30,7 @@ El objetivo fundamental de este tercer sprint es blindar de forma definitiva el 
 ---
 
 ### Metodología de Trabajo y Trazabilidad (Reglas del Sprint 3)
-*    Hito Interno y Entrega: El contenido pesado de investigación deberá estar fusionado en la rama principal para el **viernes 23 de octubre.** Esto permitirá reservar el fin de semana para la redacción del PDF resumen y los apéndices, cumpliendo con la entrega oficial fijada para el domingo 25 de octubre por la noche.   
+*    Hito Interno y Entrega: Como hasta la realización del debate hay muchas partes del sprint que no se pueden ni empezar a realizar, no vamos a ser exigentes con la unificación del contenido en la rama principal. Vamos a intentar aún así hacerlo lo antes posible, cumpliendo con la entrega oficial fijada para el domingo 25 de octubre por la noche.   
 *    Gestión de Repositorio (Carpetas): Todo el trabajo de este ciclo debe alojarse estrictamente en la carpeta /Sprint 3. Las versiones antiguas de los documentos modificados deben permanecer inalteradas en la carpeta /Sprint 2.   
 *    Evaluación de Commits: La participación individual será evaluada mediante un registro de commits graduales y continuos por parte de todo el equipo; evitar bajo ningún concepto subir todo el trabajo al final del sprint.   
 *    Transparencia de IA y Referencias: Todo uso de Inteligencia Artificial debe quedar registrado mediante enlaces obligatoriamente públicos y compartidos. Se exige un uso intensivo de referencias bibliográficas para apoyar argumentos, especialmente al justificar viabilidad tecnológica o rebatir al grupo contraparte. 
