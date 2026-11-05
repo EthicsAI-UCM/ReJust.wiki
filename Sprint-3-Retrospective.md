@@ -1,1 +1,17 @@
-.
+## Sprint Retrospective 3
+
+### ¿Qué ha funcionado bien? (Buenas prácticas consolidadas)
+1.  **Planificación adaptativa vinculada al debate (Jueves a Domingo):** Concentrar el cierre documental en el último tramo del sprint respondió a una estrategia deliberada y prevista por el equipo, ya que necesitábamos celebrar primero el debate del jueves 22 de octubre para escuchar todas las objeciones reales antes de cerrar la entrega del domingo.   
+2.  **Auditoría interna sin concesiones y unificación normativa:** Realizar una revisión cruzada de toda la memoria permitió detectar contradicciones heredadas de sprints previos y resolverlas de raíz mediante una fe de erratas explícita y un diseño de referencia único para todos los anexos.   
+3.  **Rigor jurídico-técnico y transparencia documental:** Sustituir promesas absolutas por límites empíricos respaldados en literatura reciente (Dahl et al., 2024; Magesh et al., 2025; Buolamwini y Gebru, 2018) y normativa exacta (LO 7/2021, Instrucción 2/2026, Reglamento UE 2026/1744), manteniendo trazados los enlaces de apoyo con IA, elevó notablemente la solidez académica del proyecto.   
+
+### Dificultades encontradas y cómo se superaron (Aprendizajes)
+1.  **Pico de carga y coordinación en las últimas 72 horas:** Aunque posponer la redacción final hasta después del debate del jueves estaba planificado, comprimir la escritura y maquetación del documento principal y siete anexos extensos antes del domingo generó un cuello de botella exigente para sincronizar referencias cruzadas.
+    *   **Solución:** Fijamos el Anexo I de Correcciones como texto normativo rector con prevalencia expresa sobre cualquier documento anterior, lo que permitió dividir y redactar en paralelo los anexos de riesgos, límites, colectivos y métricas bajo reglas ya cerradas.   
+2.  **Contradicciones arrastradas sobre el módulo de videovigilancia:** Al revisar el Sprint 2 detectamos choques internos graves entre hablar de vigilancia continua proactiva frente a catálogo cerrado, prometer anonimato absoluto con *Pose Estimation*, difuminar originales y conservar metadatos de forma indefinida.   
+    *   **Solución:** Adoptamos de forma unánime el modelo más garantista de búsqueda bajo demanda vinculada a incidentes o peticiones de la defensa, tratando la pose como dato potencialmente biométrico que se borra al instante y fijando plazos legales cerrados para cada registro.   
+3.  **Choque entre métricas estadísticas y minorías interseccionales:** Al cuantificar la equidad vimos que exigir tasas de acierto idénticas era técnicamente imposible y que subgrupos críticos, como mujeres extranjeras con discapacidad o mujeres gitanas (sin registro oficial de etnia), no alcanzan tamaño muestral suficiente.   
+    *   **Solución:** Sustituimos la igualdad matemática exacta por diferenciales máximos tolerados (3% y 5%) sujetos a una muestra mínima de $N = 500$ casos en el Anexo VII, complementándolos por debajo de ese umbral con auditorías cualitativas externas junto a entidades del tercer sector al amparo del art. 10.5 del Reglamento de IA.   
+
+### Conclusión de la Retrospectiva
+Cerramos el tercer sprint habiendo aprendido que la madurez de un proyecto de IA pública de alto riesgo no se demuestra defendiendo a toda costa el diseño inicial ni prometiendo un control técnico infalible, sino reconociendo abiertamente sus fragilidades materiales, recortando funciones invasivas cuando amenazan derechos fundamentales y subordinando la propia existencia del sistema a que demuestre superar en garantías a la inversión equivalente en profesionales humanos.
